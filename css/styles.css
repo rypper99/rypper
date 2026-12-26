@@ -9,7 +9,7 @@ body {
   border: 1px solid black;
 }
 .page-title {
-  background-color: rgb(187, 187, 247);
+  background-color: rgb(247, 187, 187);
   color: black;
   text-align: center;
   margin-top: 2px;
@@ -19,6 +19,20 @@ body {
   border: 1px solid black;
   font-weight: bold;
 }
+.page-header {
+  position: -webkit-sticky; /* Safari */
+  position: sticky; 
+  background-color: grey;
+  top: 0px;
+}
+.page-title {
+  color:white;
+  background-color: red
+}
+.main {
+  margin-top: 15px; /* Add a top margin to avoid content overlay */
+}
+
 h1 {
   font-weight: bold;
   margin-top: 5px;
@@ -60,19 +74,7 @@ p {
 table, th, td {
   border:0px solid black;
 }
-.page-header {
-  position: -webkit-sticky; /* Safari */
-  position: sticky; 
-  background-color: grey;
-  top: 0px;
-}
-.page-title {
-  color:white;
-  background-color: red
-}
-.main {
-  margin-top: 15px; /* Add a top margin to avoid content overlay */
-}
+
 
 .collapsible-item {
   margin-top: 5px;
