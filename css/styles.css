@@ -36,8 +36,6 @@ body {
 	margin-bottom: 2px;
   margin-left: 0px;
   margin-right: 00px;
-  border: 1px solid black;
-  font-weight: bold;
 }
 .main {
   margin-top: 15px; /* Add a top margin to avoid content overlay */
