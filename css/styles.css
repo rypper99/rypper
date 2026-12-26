@@ -31,6 +31,7 @@ body {
 .page-title {
   color: red;
   text-align: center;
+  font-weight: bold;
 }
 
 .main {
