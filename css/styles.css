@@ -29,7 +29,8 @@ body {
 }
 .page-title {
   color:white;
-  background-color: red
+  background-color: red;
+  text-align: center;
 }
 .main {
   margin-top: 15px; /* Add a top margin to avoid content overlay */
