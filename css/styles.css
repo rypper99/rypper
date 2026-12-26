@@ -32,6 +32,10 @@ body {
   background-color: red;
   text-align: center;
   color: black;
+  margin-top: 2px;
+	margin-bottom: 2px;
+  margin-left: 0px;
+  margin-right: 00px;
 }
 .main {
   margin-top: 15px; /* Add a top margin to avoid content overlay */
